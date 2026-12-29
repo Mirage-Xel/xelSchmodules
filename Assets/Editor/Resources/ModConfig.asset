@@ -19,7 +19,7 @@ MonoBehaviour:
     usually involving some form of scuffed defuser read. \nCurrently contains Dot
     Clouds (xelDotClouds) and Keypad Masked (xelKeypadMasked). X, Y, And Zee (xelXYAndZee)
     coming soon. Manuals available on the Repository of Manual Pages."
-  version: 1.0
+  version: 1.0.7
   outputFolder: build
   debugBuild: 1
   previewImage: {fileID: 2800000, guid: 66892179572e0864f99c5cf423921799, type: 3}

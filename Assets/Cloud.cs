@@ -1,12 +1,11 @@
 ﻿using UnityEngine;
 public class Cloud : MonoBehaviour {
     KMSelectable[] dots;
-    DotClouds module;
+    [SerializeField] DotClouds module;
     public string index;
 	// Use this for initialization
 	void Awake () {
         dots = GetComponentsInChildren<KMSelectable>();
-        module = GetComponentInParent<DotClouds>();
     }
 	
 	// Update is called once per frame
@@ -15,7 +14,7 @@ public class Cloud : MonoBehaviour {
             dot.OnInteract += delegate { if (!module.solved)
                 {
                     module.GetComponent<KMBombModule>().HandleStrike();
-                    Debug.LogFormat("[Dot Clouds #{0}] Pressed a dot from cloud {1}. Strike!", module.id, index);
+                    Debug.LogFormat("[Dot Clouds #{0}] Pressed a dot from cloud {1}. Strike!", module.moduleId, index);
                 }
             return false; };
 	}
@@ -29,7 +28,7 @@ public class Cloud : MonoBehaviour {
             {
                 module.GetComponent<KMBombModule>().HandlePass();
                 module.GetComponent<KMAudio>().PlayGameSoundAtTransform(KMSoundOverride.SoundEffect.CorrectChime, transform);
-                Debug.LogFormat("[Dot Clouds #{0}] Pressed the lone dot. Module solved", module.id);
+                Debug.LogFormat("[Dot Clouds #{0}] Pressed the lone dot. Module solved.", module.moduleId);
                 module.solved = true;
             }
             return false; };

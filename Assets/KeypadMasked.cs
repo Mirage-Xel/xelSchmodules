@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 public class KeypadMasked : MonoBehaviour {
-    int id;
+    int moduleId;
     static int idCounter = 1;
     [SerializeField] GameObject[] keyObjs;
     [SerializeField] MeshRenderer[] leds;
@@ -16,7 +16,7 @@ public class KeypadMasked : MonoBehaviour {
 
         // Use this for initialization
 	void Start () {
-        id = idCounter++;
+        moduleId = idCounter++;
         GenerateKeys();
         for (int i = 0; i < 4; i++)
         {
@@ -26,23 +26,23 @@ public class KeypadMasked : MonoBehaviour {
             {
                 if (!sortOrder.Take(progress).Contains(dummyplug) && !globalStriking)
                 {
-                    Debug.LogFormat("[Keypad Masked #{0}] Pressed key {1}.", id, dummyplug + 1);
+                    Debug.LogFormat("[Keypad Masked #{0}] Pressed key {1}.", moduleId, dummyplug + 1);
                     StartCoroutine(KeyAnim(dummyplug, dummyplug != sortOrder[progress]));
                     if (dummyplug == sortOrder[progress])
                     {
                         progress++;
-                        Debug.LogFormat("[Keypad Masked #{0}] That was correct.", id);
+                        Debug.LogFormat("[Keypad Masked #{0}] That was correct.", moduleId);
                         if (progress == 4)
                         {
                             GetComponent<KMAudio>().PlayGameSoundAtTransform(KMSoundOverride.SoundEffect.CorrectChime, transform);
                             GetComponent<KMBombModule>().HandlePass();
-                            Debug.LogFormat("[Keypad Masked #{0}] Module solved.", id);
+                            Debug.LogFormat("[Keypad Masked #{0}] Module solved.", moduleId);
                         }
                     }
                     else
                     {
                         GetComponent<KMBombModule>().HandleStrike();
-                        Debug.LogFormat("[Keypad Masked #{0}] That was incorrect. Strike!", id);
+                        Debug.LogFormat("[Keypad Masked #{0}] That was incorrect. Strike!", moduleId);
                     }
                 }
                 return false;
@@ -59,10 +59,10 @@ public class KeypadMasked : MonoBehaviour {
         for (int i = 0; i < 8; i += 2)
         {
             keys[i/2] = new Key(symbols[i], symbols[i + 1]);
-            Debug.LogFormat("[Keypad Masked #{0}] Key {1} uses symbols {2} and {3}.", id, i / 2 + 1, symbols[i]+1, symbols[i + 1]+1);
+            Debug.LogFormat("[Keypad Masked #{0}] Key {1} uses symbols {2} and {3}.", moduleId, i / 2 + 1, symbols[i]+1, symbols[i + 1]+1);
         }
         sortOrder = keys.Select(x => keys.OrderBy(y => y).IndexOf(z => z.Equals(x))).ToList();
-        Debug.LogFormat("[Keypad Masked #{0}] The order to press the keys is {1}.", id, sortOrder.Select(x => x+1).Join(", "));
+        Debug.LogFormat("[Keypad Masked #{0}] The order to press the keys is {1}.", moduleId, sortOrder.Select(x => x+1).Join(", "));
 	}
     private IEnumerator KeyAnim(int key, bool striking)
     {

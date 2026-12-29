@@ -36,7 +36,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 4585553835440934}
-  - component: {fileID: 114955310466195888}
+  - component: {fileID: 114606802934899886}
   m_Layer: 0
   m_Name: Key_TL
   m_TagString: Untagged
@@ -85,7 +85,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4589402449172896}
   - component: {fileID: 331720803103559542}
-  - component: {fileID: 114796056812771528}
+  - component: {fileID: 114899502033233858}
   m_Layer: 0
   m_Name: New Sprite (5)
   m_TagString: Untagged
@@ -121,7 +121,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4170818547062322}
   - component: {fileID: 212043667864578414}
-  - component: {fileID: 114307186539724362}
+  - component: {fileID: 114473494393399552}
   m_Layer: 0
   m_Name: New Sprite (6)
   m_TagString: Untagged
@@ -173,7 +173,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 4549653549287618}
-  - component: {fileID: 114713439378559912}
+  - component: {fileID: 114680616017431462}
   m_Layer: 0
   m_Name: Key_BL
   m_TagString: Untagged
@@ -222,7 +222,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4051617596028822}
   - component: {fileID: 331089202432714902}
-  - component: {fileID: 114251304789721436}
+  - component: {fileID: 114966787280028054}
   m_Layer: 0
   m_Name: New Sprite (5)
   m_TagString: Untagged
@@ -239,7 +239,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4488440099015094}
   - component: {fileID: 212967631042137552}
-  - component: {fileID: 114557434987045882}
+  - component: {fileID: 114029152813933652}
   m_Layer: 0
   m_Name: New Sprite (6)
   m_TagString: Untagged
@@ -326,7 +326,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4133550045495696}
   - component: {fileID: 331856720232537862}
-  - component: {fileID: 114912979733861648}
+  - component: {fileID: 114751905407530024}
   m_Layer: 0
   m_Name: New Sprite (3)
   m_TagString: Untagged
@@ -405,7 +405,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 4370714357589136}
-  - component: {fileID: 114644449659526718}
+  - component: {fileID: 114586296402718124}
   m_Layer: 0
   m_Name: Key_TR
   m_TagString: Untagged
@@ -439,7 +439,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4342177101151326}
   - component: {fileID: 212571952019066028}
-  - component: {fileID: 114669552385310532}
+  - component: {fileID: 114470788996652724}
   m_Layer: 0
   m_Name: New Sprite (4)
   m_TagString: Untagged
@@ -510,7 +510,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4552636483128442}
   - component: {fileID: 212910940983638664}
-  - component: {fileID: 114151872464870476}
+  - component: {fileID: 114391399235023642}
   m_Layer: 0
   m_Name: New Sprite (2)
   m_TagString: Untagged
@@ -526,7 +526,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 4907946045778222}
-  - component: {fileID: 114939241948687976}
+  - component: {fileID: 114781812208405494}
   m_Layer: 0
   m_Name: Key_BR
   m_TagString: Untagged
@@ -578,7 +578,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4779832989990400}
   - component: {fileID: 331975899711238780}
-  - component: {fileID: 114029568822101304}
+  - component: {fileID: 114494783855111440}
   m_Layer: 0
   m_Name: New Sprite (1)
   m_TagString: Untagged
@@ -594,7 +594,7 @@ Transform:
   m_GameObject: {fileID: 1350168724382360}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4549653549287618}
   m_RootOrder: 2
@@ -633,7 +633,7 @@ Transform:
   m_GameObject: {fileID: 1448190496101586}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4907946045778222}
   m_RootOrder: 3
@@ -646,7 +646,7 @@ Transform:
   m_GameObject: {fileID: 1255573802130900}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.0019507539, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4370714357589136}
   m_RootOrder: 2
@@ -712,7 +712,7 @@ Transform:
   m_GameObject: {fileID: 1781816994638320}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4907946045778222}
   m_RootOrder: 4
@@ -783,7 +783,7 @@ Transform:
   m_GameObject: {fileID: 1362329845184130}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4549653549287618}
   m_RootOrder: 1
@@ -873,7 +873,7 @@ Transform:
   m_GameObject: {fileID: 1834105376731144}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0030000051}
-  m_LocalScale: {x: 0.018000007, y: 0.018000007, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4585553835440934}
   m_RootOrder: 3
@@ -917,7 +917,7 @@ Transform:
   m_GameObject: {fileID: 1198796571447624}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.0019507539, z: 0.0029999986}
-  m_LocalScale: {x: 0.018000014, y: 0.018000014, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4370714357589136}
   m_RootOrder: 1
@@ -1009,7 +1009,7 @@ Transform:
   m_GameObject: {fileID: 1987227071407488}
   m_LocalRotation: {x: -0.7071068, y: -0.00000003090862, z: -0.00000003090862, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0.023062322, z: 0.0030000051}
-  m_LocalScale: {x: 0.018000007, y: 0.018000007, z: 1}
+  m_LocalScale: {x: -0.018, y: 0.018, z: 1}
   m_Children: []
   m_Father: {fileID: 4585553835440934}
   m_RootOrder: 2
@@ -1506,19 +1506,19 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1295437826136766}
   m_Mesh: {fileID: 4300006, guid: 4109be4c1d23f41498bd9dcc52605aa4, type: 3}
---- !u!114 &114029568822101304
+--- !u!114 &114029152813933652
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1987227071407488}
+  m_GameObject: {fileID: 1362329845184130}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ShaderNames:
-  - Sprites/Mask
+  - Sprites/Default
 --- !u!114 &114062025303193968
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1545,10 +1545,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Parent: {fileID: 0}
   Children:
-  - {fileID: 114955310466195888}
-  - {fileID: 114644449659526718}
-  - {fileID: 114713439378559912}
-  - {fileID: 114939241948687976}
+  - {fileID: 114606802934899886}
+  - {fileID: 114586296402718124}
+  - {fileID: 114680616017431462}
+  - {fileID: 114781812208405494}
   IsPassThrough: 0
   ChildRowLength: 2
   Highlight: {fileID: 114393309845396874}
@@ -1558,19 +1558,6 @@ MonoBehaviour:
   AllowSelectionWrapY: 1
   ForceSelectionHighlight: 0
   ForceInteractionHighlight: 0
---- !u!114 &114151872464870476
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1834105376731144}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - Sprites/Default
 --- !u!114 &114167995563357042
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1608,19 +1595,6 @@ MonoBehaviour:
   m_Script: {fileID: -1675560866, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &114251304789721436
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1350168724382360}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - Sprites/Mask
 --- !u!114 &114255566767872716
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1647,19 +1621,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   HighlightScale: {x: 0, y: 0, z: 0}
   OutlineAmount: 0
---- !u!114 &114307186539724362
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1255573802130900}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - Sprites/Default
 --- !u!114 &114390775942579214
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1673,6 +1634,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ShaderNames:
   - KT/Mobile/Diffuse
+--- !u!114 &114391399235023642
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1834105376731144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShaderNames:
+  - Sprites/Default
 --- !u!114 &114393309845396874
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1699,6 +1673,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ShaderNames:
   - KT/Mobile/Diffuse
+--- !u!114 &114470788996652724
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1781816994638320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShaderNames:
+  - Sprites/Default
+--- !u!114 &114473494393399552
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1255573802130900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShaderNames:
+  - Sprites/Default
 --- !u!114 &114487422519880568
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1712,6 +1712,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ShaderNames:
   - KT/Mobile/Diffuse
+--- !u!114 &114494783855111440
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1987227071407488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShaderNames:
+  - Sprites/Mask
 --- !u!114 &114511337490408048
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1725,33 +1738,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ShaderNames:
   - KT/Mobile/Diffuse
---- !u!114 &114557434987045882
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1362329845184130}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - Sprites/Default
---- !u!114 &114624372447566672
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1796247553397132}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - KT/Mobile/Diffuse
---- !u!114 &114644449659526718
+--- !u!114 &114586296402718124
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
@@ -1773,20 +1760,42 @@ MonoBehaviour:
   AllowSelectionWrapY: 0
   ForceSelectionHighlight: 0
   ForceInteractionHighlight: 0
---- !u!114 &114669552385310532
+--- !u!114 &114606802934899886
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1781816994638320}
+  m_GameObject: {fileID: 1147496351794434}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1702003387, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Parent: {fileID: 114143873115617754}
+  Children: []
+  IsPassThrough: 0
+  ChildRowLength: 0
+  Highlight: {fileID: 114210924654699342}
+  SelectableColliders: []
+  DefaultSelectableIndex: 0
+  AllowSelectionWrapX: 0
+  AllowSelectionWrapY: 0
+  ForceSelectionHighlight: 0
+  ForceInteractionHighlight: 0
+--- !u!114 &114624372447566672
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1796247553397132}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ShaderNames:
-  - Sprites/Default
---- !u!114 &114713439378559912
+  - KT/Mobile/Diffuse
+--- !u!114 &114680616017431462
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
@@ -1808,12 +1817,12 @@ MonoBehaviour:
   AllowSelectionWrapY: 0
   ForceSelectionHighlight: 0
   ForceInteractionHighlight: 0
---- !u!114 &114796056812771528
+--- !u!114 &114751905407530024
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1198796571447624}
+  m_GameObject: {fileID: 1448190496101586}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
@@ -1821,6 +1830,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ShaderNames:
   - Sprites/Mask
+--- !u!114 &114781812208405494
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1847189402569586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1702003387, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Parent: {fileID: 114143873115617754}
+  Children: []
+  IsPassThrough: 0
+  ChildRowLength: 0
+  Highlight: {fileID: 114266124605046274}
+  SelectableColliders: []
+  DefaultSelectableIndex: 0
+  AllowSelectionWrapX: 0
+  AllowSelectionWrapY: 0
+  ForceSelectionHighlight: 0
+  ForceInteractionHighlight: 0
 --- !u!114 &114841491527379800
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1858,6 +1889,19 @@ MonoBehaviour:
   m_Script: {fileID: -381104716, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &114899502033233858
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1198796571447624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShaderNames:
+  - Sprites/Mask
 --- !u!114 &114903059070399940
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1872,19 +1916,6 @@ MonoBehaviour:
   ModuleType: xelKeypadMasked
   ModuleDisplayName: Keypad Masked
   RequiresTimerVisibility: 0
---- !u!114 &114912979733861648
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1448190496101586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShaderNames:
-  - Sprites/Mask
 --- !u!114 &114921284539183836
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1898,50 +1929,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   HighlightScale: {x: 0, y: 0, z: 0}
   OutlineAmount: 0
---- !u!114 &114939241948687976
+--- !u!114 &114966787280028054
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1847189402569586}
+  m_GameObject: {fileID: 1350168724382360}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1702003387, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+  m_Script: {fileID: -1005838349, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Parent: {fileID: 114143873115617754}
-  Children: []
-  IsPassThrough: 0
-  ChildRowLength: 0
-  Highlight: {fileID: 114266124605046274}
-  SelectableColliders: []
-  DefaultSelectableIndex: 0
-  AllowSelectionWrapX: 0
-  AllowSelectionWrapY: 0
-  ForceSelectionHighlight: 0
-  ForceInteractionHighlight: 0
---- !u!114 &114955310466195888
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1147496351794434}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1702003387, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Parent: {fileID: 114143873115617754}
-  Children: []
-  IsPassThrough: 0
-  ChildRowLength: 0
-  Highlight: {fileID: 114210924654699342}
-  SelectableColliders: []
-  DefaultSelectableIndex: 0
-  AllowSelectionWrapX: 0
-  AllowSelectionWrapY: 0
-  ForceSelectionHighlight: 0
-  ForceInteractionHighlight: 0
+  ShaderNames:
+  - Sprites/Mask
 --- !u!114 &114967810442051874
 MonoBehaviour:
   m_ObjectHideFlags: 1
